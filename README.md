@@ -1,6 +1,6 @@
 # Retail Demand Forecasting and Anomaly Alerts
 
-**Author:** NITU KUMARI | [LinkedIn](https:/www.linkedin.com/in/nitu-kumari-303046395)
+**Author:** NITU KUMARI | [LinkedIn](https://www.linkedin.com/in/nitu-kumari-303046395)
 
 ## Problem
 Store managers need to know the expected demand and be alerted when sales move unusually.
